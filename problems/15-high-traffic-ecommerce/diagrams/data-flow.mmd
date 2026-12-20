@@ -1,0 +1,5 @@
+flowchart TD
+    A[100k Users Hit /product/sneaker] --> B[CDN Serves Cached HTML Shell]
+    B --> C[Client Fetches /api/offers]
+    C --> D[Edge Micro-Cache: 5s TTL]
+    D --> E[Accurate Stock + Zero Origin Meltdown]

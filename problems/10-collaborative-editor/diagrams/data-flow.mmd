@@ -1,0 +1,6 @@
+flowchart TD
+    A[Client Reconnects] --> B[Send Local State Vector]
+    B --> C[Server Computes Missing Deltas]
+    C --> D[Client Merges Remote Deltas]
+    D --> E[Client Sends Offline Local Deltas]
+    E --> F[All Clients Converge]

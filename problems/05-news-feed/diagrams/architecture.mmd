@@ -1,0 +1,8 @@
+flowchart TD
+    A[Feed API: cursor pagination] --> B[Normalized Entity Cache]
+    B --> C[Ordered Feed IDs]
+    C --> D[Dynamic Virtualizer]
+    D --> E[PostCard Components]
+    F[IntersectionObserver Sentinel] --> A
+    G[Optimistic Mutations: Like / Post] --> B
+    G --> A

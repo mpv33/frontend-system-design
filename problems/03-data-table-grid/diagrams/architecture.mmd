@@ -1,0 +1,7 @@
+flowchart TD
+    A[Raw Data / Server API] --> B[Table Engine: Filter -> Sort -> Paginate]
+    B --> C[Visible Row Model]
+    C --> D[2D Virtualizer]
+    E[Scroll Events] --> D
+    D --> F[Rendered Viewport Rows & Cells]
+    G[Column State: Widths / Pinned] --> F

@@ -1,0 +1,7 @@
+flowchart TD
+    A[Normalized Store: nodesById + expandedIds] --> B[Flatten Visible Tree]
+    B --> C[Flat Visible List with depth]
+    C --> D[Virtualizer]
+    D --> E[TreeRow Components]
+    F[CRUD / DnD Actions] --> A
+    F --> G[Backend API]

@@ -1,0 +1,5 @@
+flowchart TD
+    A[Route Matches /billing] --> B[Lookup billing-mfe in Manifest]
+    B --> C[Load Versioned remoteEntry.js]
+    C -->|Success| D[Resolve Shared Singletons + Mount]
+    C -->|Timeout / Error| E[ErrorBoundary Fallback + Alert Team]

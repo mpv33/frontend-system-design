@@ -1,0 +1,8 @@
+flowchart TD
+    A[User Edits Task] --> B[Atomic IndexedDB Write: record + outbox]
+    B --> C[UI Updates Instantly]
+    C --> D{Online?}
+    D -->|No| E[Wait for Reconnect / Background Sync]
+    D -->|Yes| F[Push Outbox Batch]
+    F -->|Applied| G[Remove Outbox Entry + Update serverVersion]
+    F -->|Conflict| H[Resolve Conflict + Update Local Record]

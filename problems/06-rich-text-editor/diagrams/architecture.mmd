@@ -1,0 +1,7 @@
+flowchart TD
+    A[User Input: beforeinput / Keymap / Paste] --> B[Command / Plugin]
+    B --> C[Create Transaction]
+    C --> D[Validate Against Schema]
+    D --> E[New EditorState + History Stack]
+    E --> F[View Reconciler]
+    F --> G[ContentEditable DOM + Synced Selection]

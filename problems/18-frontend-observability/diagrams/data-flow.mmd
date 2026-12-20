@@ -1,0 +1,7 @@
+flowchart TD
+    A[Error Thrown] --> B[SDK Captures Stack + Breadcrumbs]
+    B --> C[Scrub PII + Session Dedupe + Batch]
+    C --> D[Ingest & Symbolicate with Source Map]
+    D --> E[Compute Fingerprint]
+    E -->|Existing Issue| F[Increment Counts + Check Spike Alert]
+    E -->|New Issue| G[Create Issue + Notify Owning Team]

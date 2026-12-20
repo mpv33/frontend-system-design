@@ -1,0 +1,6 @@
+flowchart TD
+    A[Sentinel Enters RootMargin] --> B{Loading or !hasMore?}
+    B -->|Yes| C[No-op]
+    B -->|No| D[Fetch with nextCursor]
+    D -->|Success| E[Normalize + Dedupe + Append]
+    D -->|Error| F[Show Retry Banner]

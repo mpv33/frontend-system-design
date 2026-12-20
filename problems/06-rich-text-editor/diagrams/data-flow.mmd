@@ -1,0 +1,6 @@
+flowchart TD
+    A[DOM beforeinput] --> B{IME Composing?}
+    B -->|Yes| C[Let Browser Compose, Commit on compositionend]
+    B -->|No| D[Prevent Default + Map to Transaction]
+    D --> E[Apply Steps + Normalize Schema]
+    E --> F[Diff & Patch DOM + Restore Selection]

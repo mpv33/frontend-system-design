@@ -1,0 +1,10 @@
+flowchart TD
+    A[Application Components] --> B[Toast API]
+    B --> C[Notification Store]
+    C --> D[Toast Provider]
+    D --> E[Toast Container]
+    E --> F[Toast Components]
+    F --> G[Portal / DOM]
+
+    C --> H[Timer Manager]
+    H --> C

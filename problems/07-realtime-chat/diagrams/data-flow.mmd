@@ -1,0 +1,7 @@
+flowchart TD
+    A[User Sends] --> B[Insert Optimistic Message + Outbox]
+    B --> C{WS Connected?}
+    C -->|No| D[Keep in Outbox Until Reconnect]
+    C -->|Yes| E[Send Over WebSocket]
+    E -->|Ack| F[Mark Sent + Remove Outbox]
+    E -->|Timeout| G[Retry with Backoff / Mark Failed]

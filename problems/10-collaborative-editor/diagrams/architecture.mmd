@@ -1,0 +1,7 @@
+flowchart TD
+    A[Rich Text Editor View] <--> B[CRDT Document Engine]
+    A <--> C[Awareness: Remote Cursors]
+    B <--> D[(IndexedDB Local Persistence)]
+    B <--> E[WebSocket Sync Provider]
+    C <--> E
+    E <--> F[Collab Server + Snapshot Store]

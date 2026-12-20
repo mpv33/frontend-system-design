@@ -1,0 +1,7 @@
+flowchart TD
+    A[setState Called] --> B[Compute Next Immutable State]
+    B --> C{Object.is next, prev?}
+    C -->|Yes| D[No-op]
+    C -->|No| E[Swap State Reference]
+    E --> F[Notify Listeners]
+    F --> G[React Checks Selector Equality]

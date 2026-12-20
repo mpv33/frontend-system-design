@@ -1,0 +1,5 @@
+flowchart TD
+    A[Trigger Clicked] --> B[Mount Portal + Register DismissableLayer]
+    B --> C[Trap Focus Inside Content]
+    C --> D{Escape / Outside Click / Close}
+    D --> E[Unmount Portal + Restore Focus to Trigger]

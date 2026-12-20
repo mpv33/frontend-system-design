@@ -1,0 +1,7 @@
+flowchart TD
+    A[Drag Start] --> B[Snapshot State + Mount DragOverlay]
+    B --> C[Pointer Move -> Collision Detection]
+    C --> D[Render Drop Placeholder]
+    D --> E[Drop -> Compute Fractional Rank]
+    E --> F[Optimistic Update + PATCH API]
+    F -->|Error| G[Rollback to Snapshot + Toast]

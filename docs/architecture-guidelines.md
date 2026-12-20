@@ -60,6 +60,13 @@ View (components) → State (client store / server cache) → Transport (API cli
 
 ```
 problems/NN-problem-name/
-├── README.md        # RADIO write-up
-└── components/      # Prototype components + *.stories.tsx
+├── README.md               # Problem details and requirements
+├── diagrams/
+│   ├── architecture.mmd    # Mermaid architecture diagram
+│   └── data-flow.mmd       # Mermaid data-flow diagram
+└── src/
+    ├── App.tsx             # Problem page rendered in the explorer
+    └── App.stories.tsx     # Storybook story
 ```
+
+Problem metadata (title, difficulty, level, tags) lives in `problems/index.ts`. Problem pages are rendered with the shared `ProblemOverview` component. When a solution is added, put its components, hooks, and stories under the problem's `src/` folder.

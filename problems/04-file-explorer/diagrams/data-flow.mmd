@@ -1,0 +1,7 @@
+flowchart TD
+    A[Click Folder] --> B{Children Loaded?}
+    B -->|Yes| C[Toggle expandedIds]
+    B -->|No| D[Add to loadingIds]
+    D --> E[Fetch Children]
+    E -->|Success| F[Merge into nodesById + Expand]
+    E -->|Error| G[Remove loadingIds + Show Retry]

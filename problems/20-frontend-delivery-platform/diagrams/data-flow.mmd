@@ -1,0 +1,6 @@
+flowchart TD
+    A[New Build Ready] --> B[Route 1% Sticky Cohort to Canary]
+    B --> C{Error Rate / Web Vitals / 5xx Healthy?}
+    C -->|No| D[Auto-Rollback: Flip Manifest Pointer]
+    C -->|Yes| E[5% -> 25% -> 100% Promote]
+    E --> F[Keep Previous Version Assets Live for Skew Safety]

@@ -1,0 +1,11 @@
+flowchart LR
+    A[Browser SDK: Collectors + Sampler] --> B[Ingestion Edge]
+    B --> C[Stream Queue: Kafka]
+    C --> D[Enrichment + Symbolication]
+    E[CI: Private Source Maps] --> D
+    D --> F[Fingerprinting & Grouping]
+    F --> G[(Columnar Metrics: ClickHouse)]
+    F --> H[(Issue Store)]
+    G --> I[Alerting & Budgets]
+    G --> J[Observability Dashboard]
+    H --> J

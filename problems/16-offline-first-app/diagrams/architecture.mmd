@@ -1,0 +1,7 @@
+flowchart TD
+    A[React UI] <--> B[Repository + LiveQuery]
+    B <--> C[(IndexedDB: records + outbox)]
+    D[Sync Engine: Web Worker] <--> C
+    D <--> E[Sync API: push / pull]
+    F[Service Worker: App Shell + Background Sync] --> D
+    G[Web Locks Leader Election] --> D

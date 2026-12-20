@@ -1,0 +1,9 @@
+flowchart TD
+    A[Keystroke] --> B[Reset Debounce]
+    B --> C[Abort Previous Fetch]
+    C --> D[Check LRU Cache]
+    D -->|Hit| E[Update Items]
+    D -->|Miss| F[Fetch with Signal]
+    F --> G{Latest Request?}
+    G -->|No| H[Discard]
+    G -->|Yes| I[Store in Cache + Render]

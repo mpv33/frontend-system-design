@@ -1,0 +1,7 @@
+flowchart TD
+    A[Pointer / Keyboard Sensors] --> B[DnD Engine + Collision Detection]
+    B --> C[Fractional Index Generator]
+    C --> D[Normalized Board Store: Optimistic Update]
+    D --> E[Board & Virtualized Columns]
+    D --> F[Board API]
+    G[WebSocket Remote Events] --> D

@@ -1,0 +1,8 @@
+flowchart TD
+    A[Host App Calls: track / getFlag] --> B[Fault-Isolated Facade + Pre-load Stub]
+    B --> C[Flag Engine: Local Deterministic Hash]
+    B --> D[Event Pipeline: Consent + PII Scrubber]
+    D --> E[Batch Queue: Size / Timer / Offline]
+    E --> F[Transport: fetch keepalive / sendBeacon]
+    F --> G[Ingestion Edge API]
+    H[Flag Config CDN / SSR Bootstrap] --> C

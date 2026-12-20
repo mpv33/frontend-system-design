@@ -1,0 +1,8 @@
+flowchart TD
+    A[Shopper Request] --> B[Global CDN / Edge Cache]
+    B -->|Cache Hit: Product Shell HTML| C[Instant First Paint + LCP Hero Image]
+    B -->|Cache Miss| D[SSR / ISR Origin]
+    D --> B
+    C --> E[Hydrate Interactive Islands: Variants / Cart]
+    E --> F[Live Price & Inventory API: Short TTL]
+    E --> G[Lazy Load Below-the-Fold: Reviews / Recs]

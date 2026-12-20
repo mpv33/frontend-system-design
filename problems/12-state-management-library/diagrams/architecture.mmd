@@ -1,0 +1,7 @@
+flowchart TD
+    A[Action / setState] --> B[Middleware Pipeline: Immer / Persist / DevTools]
+    B --> C[Core Store: state + listeners Set]
+    C --> D[useSyncExternalStore + Selector]
+    D --> E{Selected Slice Changed?}
+    E -->|No| F[Skip Re-render]
+    E -->|Yes| G[Re-render Subscribed Component]

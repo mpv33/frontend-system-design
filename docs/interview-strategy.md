@@ -53,6 +53,7 @@ Pick the deep dives that matter most for this problem, for example:
 
 ## Practice loop
 
-1. Set a 45-minute timer and write the problem's `README.md` from scratch.
-2. Compare against reference solutions and note the gaps.
-3. Build a small prototype of the trickiest component in `components/` with stories.
+1. Read the problem's `README.md`, set a timer for its duration (45–60 minutes), and design the system from scratch.
+2. Answer every question in **Expected Interview Discussion** and check your answer against **Expected Deliverables**.
+3. Compare against the reference solutions (coming soon) and note the gaps.
+4. Build a small prototype of the trickiest component in the problem's `src/` folder, with Storybook stories.

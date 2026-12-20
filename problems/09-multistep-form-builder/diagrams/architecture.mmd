@@ -1,0 +1,8 @@
+flowchart TD
+    A[Versioned JSON Schema] --> B[Rule Engine: Visibility & Branching]
+    C[Form Store: values / errors / touched] --> B
+    C --> D[Validation Engine: Sync + Async]
+    B --> E[Step Controller]
+    E --> F[Field Registry & Memoized Fields]
+    C --> G[Draft Persistence: localStorage + Server]
+    E --> H[Idempotent Submit API]

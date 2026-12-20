@@ -1,0 +1,8 @@
+flowchart TD
+    A[Figma Variables / Token JSON] --> B[Token Build Pipeline: Style Dictionary]
+    B --> C[CSS Variables + TS Types]
+    D[Headless Primitives: Focus / ARIA / Portals] --> E[Styled Components]
+    C --> E
+    E --> F[Tree-Shakable ESM Package]
+    F --> G[Product Apps: SSR + CSR]
+    E --> H[Docs + Visual Regression + Codemods]

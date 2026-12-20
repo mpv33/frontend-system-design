@@ -1,0 +1,7 @@
+flowchart TD
+    A[sdk.track] --> B{Consent Granted?}
+    B -->|No| C[Buffer or Drop]
+    B -->|Yes| D[Enrich + Scrub PII + Enqueue]
+    D --> E{Batch Full / Timer / pagehide?}
+    E -->|Yes| F[Send via fetch keepalive / sendBeacon]
+    F -->|5xx / Network Error| G[Exponential Backoff Retry]

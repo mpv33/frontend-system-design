@@ -1,0 +1,8 @@
+flowchart TD
+    A[API Invocation] --> B[Create Toast]
+    B --> C[Add to Store]
+    C --> D[Render Notification]
+    D --> E{Dismissal}
+    E -->|Timeout| F[Remove]
+    E -->|Manual| F
+    F --> G[Cleanup Timer]

@@ -1,0 +1,6 @@
+flowchart TD
+    A[Chat UI: Sidebar + MessageList + Composer] --> B[Chat Store]
+    B <--> C[(IndexedDB: messages + outbox)]
+    B <--> D[Transport Manager]
+    D <--> E[WebSocket Gateway]
+    D <--> F[REST API: history + uploads]

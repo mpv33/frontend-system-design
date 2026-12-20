@@ -1,0 +1,9 @@
+flowchart TD
+    A[User Input] --> B[Combobox Controller]
+    B --> C[Debounce Timer]
+    C --> D{Cache Hit?}
+    D -->|Yes| E[Render Suggestions]
+    D -->|No| F[Query Orchestrator + AbortController]
+    F --> G[Search API]
+    G --> H[LRU Cache]
+    H --> E

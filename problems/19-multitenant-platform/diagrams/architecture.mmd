@@ -1,0 +1,9 @@
+flowchart TD
+    A[Request: acme.app.com] --> B[Edge Tenant Resolver]
+    B --> C[Versioned Tenant Config Cache]
+    C --> D[SSR App Shell + Inlined Theme Tokens]
+    D --> E[Permission Engine: RBAC]
+    D --> F[Module Registry: Plan-Gated Lazy Modules]
+    E --> F
+    D --> G[Tenant-Scoped API Client & Caches]
+    G --> H[Regional Backend APIs: US / EU]

@@ -1,0 +1,5 @@
+flowchart TD
+    A[Click Next] --> B[Validate Visible Fields in Current Step]
+    B -->|Invalid| C[Focus Error Summary / First Invalid Field]
+    B -->|Valid| D[Re-evaluate Step Branching Rules]
+    D --> E[Advance to Next Visible Step + Move Focus to Step Heading]

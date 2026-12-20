@@ -1,0 +1,9 @@
+flowchart TD
+    A[User Navigation] --> B[App Shell / Host Router]
+    B --> C[Remote Manifest Service: Edge CDN]
+    C --> D[Load Remote Entry: billing@v2.4.1]
+    D --> E[Shared Singletons: React / Design System]
+    D --> F[ErrorBoundary + Suspense]
+    F --> G[Mounted MFE Route]
+    B <--> H[Typed Shell Event Bus / Auth Context]
+    G <--> H

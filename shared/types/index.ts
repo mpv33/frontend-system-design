@@ -20,7 +20,9 @@ export interface User {
   avatarUrl?: string
 }
 
-export type Difficulty = 'beginner' | 'intermediate' | 'advanced'
+export type Difficulty = 'medium' | 'hard' | 'very-hard'
+
+export type SeniorityLevel = 'Senior+' | 'Lead+' | 'Staff+'
 
 export interface ProblemMeta {
   id: number

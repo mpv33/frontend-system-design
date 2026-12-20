@@ -1,0 +1,7 @@
+flowchart TD
+    A[Keystroke] --> B[Update Monaco Model]
+    B --> C[Debounce 200ms -> Update VFS]
+    C --> D[Incremental esbuild-wasm Rebuild]
+    D -->|Error| E[Show Build Error Overlay]
+    D -->|Success| F[postMessage Bundle to Cross-Origin iframe]
+    F --> G[Execute + Stream Console / Errors Back]

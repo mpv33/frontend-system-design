@@ -1,0 +1,10 @@
+flowchart TD
+    A[Monaco Editor] <--> B[Virtual File System]
+    B <--> C[(IndexedDB + Cloud Sync)]
+    B <--> D[Language Service Worker: TS / ESLint]
+    D --> A
+    B --> E[Bundler Worker: esbuild-wasm]
+    F[ESM Package CDN + Cache] --> E
+    E --> G[Typed postMessage Bridge]
+    G <--> H[Sandboxed Preview iframe: Separate Origin]
+    G --> I[Console & Error Overlay]

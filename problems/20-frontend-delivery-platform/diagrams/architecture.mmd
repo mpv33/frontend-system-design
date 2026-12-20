@@ -1,0 +1,10 @@
+flowchart TD
+    A[PR / Merge] --> B[CI: Affected Build + Remote Cache + Gates]
+    B --> C[Immutable Artifact Store: app@sha]
+    C --> D[Asset Origin: Content-Hashed Files]
+    C --> E[Release Controller]
+    E --> F[Deployment Manifest: stable / canary]
+    F --> G[Global CDN + Edge Router]
+    H[Global Users] --> G
+    G --> I[Regional SSR Fleet: US / EU / APAC]
+    J[RUM + Error Metrics] --> E

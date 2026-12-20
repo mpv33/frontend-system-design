@@ -1,0 +1,6 @@
+flowchart TD
+    A[Incoming Hostname] --> B[Edge Lookup: tenantId + region]
+    B --> C[Fetch Cached TenantConfig]
+    C --> D[Verify User Membership + Permissions]
+    D --> E[SSR Shell with Inlined Theme Tokens]
+    E --> F[Lazy-Load Permitted Modules Only]
