@@ -9,6 +9,8 @@
 **Core concepts:** Schema-driven forms · validation · draft persistence · dynamic fields  
 **Tags:** `Schema-Driven UI` · `Form State` · `Validation` · `Conditional Logic` · `Draft Persistence` · `Accessibility`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/09-multistep-form-builder)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

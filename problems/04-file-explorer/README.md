@@ -9,6 +9,8 @@
 **Core concepts:** Recursive components · normalized state · lazy loading · drag-and-drop  
 **Tags:** `React` · `TypeScript` · `Tree Data Structures` · `Virtualization` · `Drag and Drop` · `Accessibility`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/04-file-explorer)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

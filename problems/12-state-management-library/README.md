@@ -9,6 +9,8 @@
 **Core concepts:** External stores · subscriptions · selectors · concurrency · caching  
 **Tags:** `State Management` · `React` · `TypeScript` · `useSyncExternalStore` · `Middleware` · `Performance`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/12-state-management-library)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

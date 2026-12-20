@@ -9,6 +9,8 @@
 **Core concepts:** SSR · streaming · hydration · ISR · edge caching · Core Web Vitals  
 **Tags:** `SSR & ISR` · `Core Web Vitals` · `Edge Caching` · `SEO` · `Performance` · `E-Commerce`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/15-high-traffic-ecommerce)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

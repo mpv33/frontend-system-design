@@ -9,6 +9,8 @@
 **Core concepts:** Design tokens · theming · headless UI · accessibility · versioning  
 **Tags:** `Design System` · `Design Tokens` · `Headless Components` · `Accessibility` · `Theming` · `Versioning`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/11-design-system)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

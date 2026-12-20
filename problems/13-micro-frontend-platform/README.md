@@ -9,6 +9,8 @@
 **Core concepts:** Module Federation · runtime composition · routing · deployment isolation  
 **Tags:** `Micro-Frontends` · `Module Federation` · `Runtime Composition` · `Shared Dependencies` · `Fault Isolation` · `Platform Architecture`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/13-micro-frontend-platform)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

@@ -9,6 +9,8 @@
 **Core concepts:** WebSockets · message delivery · offline support · synchronization  
 **Tags:** `WebSockets` · `Real-Time` · `IndexedDB` · `Optimistic UI` · `Virtualization` · `Offline Queue`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/07-realtime-chat)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

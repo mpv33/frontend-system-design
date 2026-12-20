@@ -9,6 +9,8 @@
 **Core concepts:** Tenant isolation · RBAC · configuration · customization · white-labeling  
 **Tags:** `Multi-Tenancy` · `White-Labeling` · `RBAC` · `Configuration-Driven UI` · `Tenant Isolation` · `Platform Architecture`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/19-multitenant-platform)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

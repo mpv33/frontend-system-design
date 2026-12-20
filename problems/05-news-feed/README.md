@@ -9,6 +9,8 @@
 **Core concepts:** Cursor pagination · caching · optimistic updates · virtualization  
 **Tags:** `React` · `TypeScript` · `Infinite Scroll` · `Cursor Pagination` · `Virtualization` · `Optimistic UI`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/05-news-feed)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

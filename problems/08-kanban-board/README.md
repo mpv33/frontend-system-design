@@ -9,6 +9,8 @@
 **Core concepts:** Drag-and-drop · optimistic updates · state normalization · real-time sync  
 **Tags:** `Drag and Drop` · `Fractional Indexing` · `Optimistic UI` · `Real-Time Sync` · `Virtualization` · `Accessibility`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/08-kanban-board)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

@@ -9,6 +9,8 @@
 **Core concepts:** Build systems · CI/CD · CDN · edge rendering · caching · security · governance  
 **Tags:** `CDN & Edge` · `CI/CD` · `Progressive Delivery` · `Instant Rollback` · `Multi-Region` · `Caching`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/20-frontend-delivery-platform)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

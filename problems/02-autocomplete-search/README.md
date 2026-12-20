@@ -9,6 +9,8 @@
 **Core concepts:** Debouncing · caching · race conditions · async state · accessibility  
 **Tags:** `React` · `TypeScript` · `Debouncing` · `Caching` · `Race Conditions` · `Accessibility`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/02-autocomplete-search)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

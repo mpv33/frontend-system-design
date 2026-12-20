@@ -9,6 +9,8 @@
 **Core concepts:** SDK architecture · event batching · retries · fault isolation · npm/CDN  
 **Tags:** `SDK Design` · `Feature Flags` · `Analytics` · `Event Batching` · `CDN & npm` · `Privacy`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/14-frontend-sdk-platform)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

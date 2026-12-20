@@ -9,6 +9,8 @@
 **Core concepts:** Editor architecture · document model · commands · IME · selection  
 **Tags:** `Rich Text Editor` · `Document Model` · `ContentEditable` · `Transactions` · `Plugins` · `Accessibility`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/06-rich-text-editor)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

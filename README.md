@@ -2,7 +2,9 @@
 
 # Frontend System Design
 
-**A production-grade workbook and interactive reference of 20 frontend system design problems — part of the [InterviewPro.info](https://interviewpro.info) A2Z Frontend module.**
+**20 real-world frontend system design problems — structured briefs, architecture diagrams, and an interactive React + Storybook workspace.**
+
+Part of the **[InterviewPro.info](https://interviewpro.info) — A2Z Frontend** module.
 
 [![InterviewPro.info](https://img.shields.io/badge/InterviewPro.info-A2Z_Frontend-171717?style=flat-square)](https://interviewpro.info)
 [![React](https://img.shields.io/badge/React-19-171717?style=flat-square&logo=react&logoColor=white)](https://react.dev)
@@ -11,170 +13,141 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-171717?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![Storybook](https://img.shields.io/badge/Storybook-11-171717?style=flat-square&logo=storybook&logoColor=white)](https://storybook.js.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-171717?style=flat-square)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-171717?style=flat-square&logo=vercel&logoColor=white)](https://frontend-system-design-lovat.vercel.app/)
 
-[Explore Problems](#curriculum) · [Quick Start](#quick-start) · [Architecture](#repository-architecture) · [Study Guides](#study-guides)
+[Live Demo](https://frontend-system-design-lovat.vercel.app/) · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/) · [Problems](#curriculum) · [Quick Start](#quick-start) · [Structure](#structure) · [Study Guides](#study-guides)
 
 </div>
 
 ---
 
-## Overview
+## Why This Repo
 
-**Frontend System Design** is the open-source companion workbook for the **[InterviewPro.info](https://interviewpro.info) — A2Z Frontend** module, built for senior and staff frontend engineers preparing for system design interviews and architecting complex web applications.
+Built for **Senior, Lead, and Staff** frontend engineers preparing for system design interviews and designing large-scale web apps.
 
-Each of the **20 problems** has its own folder whose `README.md` contains the full problem brief from the InterviewPro.info module: problem statement, interview scenario, functional and non-functional requirements, constraints and assumptions, expected interview discussion, and expected deliverables. Every problem also has Mermaid diagrams and its own page in the interactive explorer.
+- **20 Interview-Grade Problems** — Progressive 4-level roadmap from core UI architecture to staff-level platform engineering (45–60 min pacing).
+- **Complete Problem Briefs** — Every problem includes the statement, interview scenario, functional & non-functional requirements, constraints, expected discussion, and deliverables.
+- **Interactive Split-Screen Explorer** — Searchable, filterable monochrome app with clean URLs (`/01-notification-system` … `/20-frontend-delivery-platform`), problem brief on the left (40%) and solution workspace on the right (60%).
+- **Diagrams & Storybook Tests** — Mermaid architecture/data-flow diagrams and Storybook 11 interaction + a11y tests in real Chromium.
 
-### Highlights
+### How to Practice
 
-- **20 Interview-Ready Problems** — Grouped into four levels (Senior, Senior+, Lead, Staff) with Medium, Hard, and Very Hard difficulty and 45–60 minute interview pacing.
-- **Interactive Problem Explorer** — Responsive, monochrome Notion-inspired web app with instant search, difficulty filtering, and clean URL routing (`/01-notification-system` … `/20-frontend-delivery-platform`).
-- **Architecture & Data-Flow Diagrams** — Version-controlled Mermaid diagrams (`architecture.mmd` and `data-flow.mmd`) for every problem.
-- **Storybook 11 + Vitest Browser Testing** — Component documentation, interaction tests (`play` functions), and automated accessibility checks (`@storybook/addon-a11y`) running in real Chromium via Playwright.
-- **Strict Engineering Standards** — TypeScript strict mode, Tailwind CSS v4, and `oxlint` for fast static analysis.
+1. **Pick a problem** from the curriculum below, or open it in the [live explorer](https://frontend-system-design-lovat.vercel.app/).
+2. **Set a timer** for its interview duration (45–60 min) and read only the brief and requirements.
+3. **Design out loud** — clarify scope, sketch architecture and data flow, then answer every *Expected Interview Discussion* question.
+4. **Self-review** against the *Expected Deliverables* checklist and the problem's diagrams.
+
+> **Status:** All 20 problem briefs, diagrams, explorer pages, and tests are live. **Interactive solutions & working prototypes are coming soon.**
 
 ---
 
 ## Curriculum
 
-The 20 problems follow the four levels of the InterviewPro.info A2Z Frontend roadmap, from core frontend architecture to staff-level platform engineering. Each problem includes the problem statement, interview scenario, functional and non-functional requirements, constraints and assumptions, expected interview discussion, and expected deliverables.
+### Level 1 — Core Frontend Architecture *(Senior · Medium)*
 
-### Level 1 — Core frontend architecture
+| # | Problem | Level | Core concepts | Live |
+| --- | --- | --- | --- | --- |
+| 01 | [Notification System](problems/01-notification-system) | Senior+ | Portals, queues, timers, accessibility | [Open ↗](https://frontend-system-design-lovat.vercel.app/01-notification-system) |
+| 02 | [Autocomplete Search](problems/02-autocomplete-search) | Senior+ | Debouncing, caching, race conditions, combobox a11y | [Open ↗](https://frontend-system-design-lovat.vercel.app/02-autocomplete-search) |
+| 03 | [Data Table & Grid](problems/03-data-table-grid) | Senior+ | Virtualization, sorting, filtering, pagination, resizing | [Open ↗](https://frontend-system-design-lovat.vercel.app/03-data-table-grid) |
+| 04 | [File Explorer](problems/04-file-explorer) | Senior+ | Recursive trees, normalized state, lazy loading, DnD | [Open ↗](https://frontend-system-design-lovat.vercel.app/04-file-explorer) |
+| 05 | [News Feed](problems/05-news-feed) | Senior+ | Cursor pagination, caching, optimistic updates, virtualization | [Open ↗](https://frontend-system-design-lovat.vercel.app/05-news-feed) |
 
-**Senior · Medium**
+### Level 2 — Complex Interactive Applications *(Senior+ · Hard)*
 
-| # | Problem | Difficulty · Level | Core concepts |
-| --- | --- | --- | --- |
-| 01 | [Notification System](problems/01-notification-system) | Medium · Senior+ | Component architecture, portals, queues, timers, accessibility |
-| 02 | [Autocomplete Search](problems/02-autocomplete-search) | Medium · Senior+ | Debouncing, caching, race conditions, async state, accessibility |
-| 03 | [Data Table & Grid](problems/03-data-table-grid) | Medium · Senior+ | Virtualization, sorting, filtering, pagination, column resizing |
-| 04 | [File Explorer](problems/04-file-explorer) | Medium · Senior+ | Recursive components, normalized state, lazy loading, drag-and-drop |
-| 05 | [News Feed](problems/05-news-feed) | Medium · Senior+ | Cursor pagination, caching, optimistic updates, virtualization |
+| # | Problem | Level | Core concepts | Live |
+| --- | --- | --- | --- | --- |
+| 06 | [Rich Text Editor](problems/06-rich-text-editor) | Senior+ | Document model, commands, selection, IME, undo/redo | [Open ↗](https://frontend-system-design-lovat.vercel.app/06-rich-text-editor) |
+| 07 | [Real-Time Chat](problems/07-realtime-chat) | Senior+ | WebSockets, delivery guarantees, offline sync, ordering | [Open ↗](https://frontend-system-design-lovat.vercel.app/07-realtime-chat) |
+| 08 | [Kanban Board](problems/08-kanban-board) | Senior+ | Drag-and-drop, optimistic moves, normalization, live sync | [Open ↗](https://frontend-system-design-lovat.vercel.app/08-kanban-board) |
+| 09 | [Multi-Step Form Builder](problems/09-multistep-form-builder) | Senior+ | Schema-driven forms, validation, draft persistence | [Open ↗](https://frontend-system-design-lovat.vercel.app/09-multistep-form-builder) |
+| 10 | [Collaborative Editor](problems/10-collaborative-editor) | Senior+ | CRDT, OT, conflict resolution, presence | [Open ↗](https://frontend-system-design-lovat.vercel.app/10-collaborative-editor) |
 
-### Level 2 — Complex interactive applications
+### Level 3 — Advanced Frontend Architecture *(Lead · Hard)*
 
-**Senior+ · Hard**
+| # | Problem | Level | Core concepts | Live |
+| --- | --- | --- | --- | --- |
+| 11 | [Design System](problems/11-design-system) | Lead+ | Design tokens, theming, headless UI, a11y, versioning | [Open ↗](https://frontend-system-design-lovat.vercel.app/11-design-system) |
+| 12 | [State Management Library](problems/12-state-management-library) | Lead+ | External stores, subscriptions, selectors, concurrency | [Open ↗](https://frontend-system-design-lovat.vercel.app/12-state-management-library) |
+| 13 | [Micro-Frontend Platform](problems/13-micro-frontend-platform) | Lead+ | Module Federation, runtime composition, routing, isolation | [Open ↗](https://frontend-system-design-lovat.vercel.app/13-micro-frontend-platform) |
+| 14 | [Frontend SDK Platform](problems/14-frontend-sdk-platform) | Lead+ | Event batching, retries, fault isolation, npm/CDN | [Open ↗](https://frontend-system-design-lovat.vercel.app/14-frontend-sdk-platform) |
+| 15 | [High-Traffic E-Commerce](problems/15-high-traffic-ecommerce) | Lead+ | SSR, streaming, hydration, ISR, edge caching, Web Vitals | [Open ↗](https://frontend-system-design-lovat.vercel.app/15-high-traffic-ecommerce) |
 
-| # | Problem | Difficulty · Level | Core concepts |
-| --- | --- | --- | --- |
-| 06 | [Rich Text Editor](problems/06-rich-text-editor) | Hard · Senior+ | Editor architecture, document model, commands, IME, selection |
-| 07 | [Real-Time Chat](problems/07-realtime-chat) | Hard · Senior+ | WebSockets, message delivery, offline support, synchronization |
-| 08 | [Kanban Board](problems/08-kanban-board) | Hard · Senior+ | Drag-and-drop, optimistic updates, state normalization, real-time sync |
-| 09 | [Multi-Step Form Builder](problems/09-multistep-form-builder) | Hard · Senior+ | Schema-driven forms, validation, draft persistence, dynamic fields |
-| 10 | [Collaborative Editor](problems/10-collaborative-editor) | Hard · Senior+ | CRDT, OT, conflict resolution, presence, real-time collaboration |
+### Level 4 — Staff-Level Platform Engineering *(Staff · Very Hard)*
 
-### Level 3 — Advanced frontend architecture
-
-**Lead · Hard**
-
-| # | Problem | Difficulty · Level | Core concepts |
-| --- | --- | --- | --- |
-| 11 | [Design System](problems/11-design-system) | Hard · Lead+ | Design tokens, theming, headless UI, accessibility, versioning |
-| 12 | [State Management Library](problems/12-state-management-library) | Hard · Lead+ | External stores, subscriptions, selectors, concurrency, caching |
-| 13 | [Micro-Frontend Platform](problems/13-micro-frontend-platform) | Hard · Lead+ | Module Federation, runtime composition, routing, deployment isolation |
-| 14 | [Frontend SDK Platform](problems/14-frontend-sdk-platform) | Hard · Lead+ | SDK architecture, event batching, retries, fault isolation, npm/CDN |
-| 15 | [High-Traffic E-Commerce](problems/15-high-traffic-ecommerce) | Hard · Lead+ | SSR, streaming, hydration, ISR, edge caching, Core Web Vitals |
-
-### Level 4 — Staff-level frontend platform engineering
-
-**Staff · Very Hard**
-
-| # | Problem | Difficulty · Level | Core concepts |
-| --- | --- | --- | --- |
-| 16 | [Offline-First App](problems/16-offline-first-app) | Very Hard · Staff+ | Service workers, IndexedDB, local-first architecture, background sync |
-| 17 | [Browser IDE](problems/17-browser-ide) | Very Hard · Staff+ | Web Workers, sandboxing, editor architecture, language services |
-| 18 | [Frontend Observability](problems/18-frontend-observability) | Very Hard · Staff+ | RUM, telemetry, error tracking, profiling, performance budgets |
-| 19 | [Multi-Tenant Platform](problems/19-multitenant-platform) | Very Hard · Staff+ | Tenant isolation, RBAC, configuration, customization, white-labeling |
-| 20 | [Frontend Delivery Platform](problems/20-frontend-delivery-platform) | Very Hard · Staff+ | Build systems, CI/CD, CDN, edge rendering, caching, security, governance |
-
-Solutions and working prototypes for every problem are **coming soon**.
-
-### Project Status
-
-| Area | Status |
-| --- | --- |
-| Problem briefs and requirements (20/20) | ✅ Complete |
-| Interactive problem explorer (search, filters, per-problem pages) | ✅ Complete |
-| Storybook stories and browser tests for every problem page | ✅ Complete |
-| Architecture and data-flow diagrams | ✅ Available |
-| Solutions and working prototypes | 🚧 Coming soon |
+| # | Problem | Level | Core concepts | Live |
+| --- | --- | --- | --- | --- |
+| 16 | [Offline-First App](problems/16-offline-first-app) | Staff+ | Service workers, IndexedDB, local-first, background sync | [Open ↗](https://frontend-system-design-lovat.vercel.app/16-offline-first-app) |
+| 17 | [Browser IDE](problems/17-browser-ide) | Staff+ | Web Workers, sandboxing, editor architecture, LSP | [Open ↗](https://frontend-system-design-lovat.vercel.app/17-browser-ide) |
+| 18 | [Frontend Observability](problems/18-frontend-observability) | Staff+ | RUM, telemetry, error tracking, profiling, budgets | [Open ↗](https://frontend-system-design-lovat.vercel.app/18-frontend-observability) |
+| 19 | [Multi-Tenant Platform](problems/19-multitenant-platform) | Staff+ | Tenant isolation, RBAC, config, white-labeling | [Open ↗](https://frontend-system-design-lovat.vercel.app/19-multitenant-platform) |
+| 20 | [Frontend Delivery Platform](problems/20-frontend-delivery-platform) | Staff+ | Build systems, CI/CD, CDN, edge rendering, governance | [Open ↗](https://frontend-system-design-lovat.vercel.app/20-frontend-delivery-platform) |
 
 ---
 
 ## Quick Start
 
-### Prerequisites
-
-- **Node.js** 20+
-- **npm** 10+
-
-### Run Locally
+Requires **Node.js 20+** and **npm 10+**.
 
 ```bash
-git clone https://github.com/<your-username>/frontend-system-design.git
+git clone https://github.com/mpv33/frontend-system-design.git
 cd frontend-system-design
 npm install
 
-npm run dev         # App explorer at http://localhost:5173
-npm run storybook   # Storybook workshop at http://localhost:6006
+npm run dev         # Explorer at http://localhost:5173
+npm run storybook   # Storybook at http://localhost:6006
 ```
 
-### Scripts
-
-| Command | Description |
+| Script | Purpose |
 | --- | --- |
-| `npm run dev` | Start the Vite development server |
-| `npm run build` | Type-check and build the production bundle |
-| `npm run preview` | Preview the production build locally |
-| `npm run storybook` | Launch Storybook on port `6006` |
-| `npm run build-storybook` | Build a static Storybook site |
-| `npm run test` | Run Storybook interaction tests in Playwright Chromium |
-| `npm run test:chrome` | Run Storybook interaction tests using installed Google Chrome |
-| `npm run typecheck` | Run TypeScript type-checking (`tsc -b`) |
-| `npm run lint` | Run `oxlint` static analysis |
+| `npm run dev` / `build` / `preview` | Run, build, or preview the Vite app |
+| `npm run storybook` / `build-storybook` | Run or build Storybook 11 |
+| `npm run test` / `test:chrome` | Run Storybook interaction & a11y tests (`test:chrome` for macOS 12) |
+| `npm run typecheck` / `lint` | TypeScript strict check (`tsc -b`) and `oxlint` |
+| `npm run build:deploy` | Build the app to `dist/` and Storybook to `dist/storybook/` |
 
-> **Note:** Before running `npm run test` for the first time, install Playwright's browser with `npx playwright install chromium`. On macOS 12, use `npm run test:chrome` with Google Chrome installed.
+### Deployment
+
+The site is deployed on [Vercel](https://vercel.com) from this GitHub repo. `vercel.json` sets the build command (`npm run build:deploy`), the output directory (`dist`), and the rewrite that serves clean problem URLs such as `/01-notification-system`.
+
+- **App:** [https://frontend-system-design-lovat.vercel.app/](https://frontend-system-design-lovat.vercel.app/)
+- **Storybook:** [https://frontend-system-design-lovat.vercel.app/storybook/](https://frontend-system-design-lovat.vercel.app/storybook/)
+
+Every problem page has its own URL, for example [`/01-notification-system`](https://frontend-system-design-lovat.vercel.app/01-notification-system).
+
+To deploy your own copy: import the repo in Vercel, keep the framework preset as **Other**, and leave the build settings to `vercel.json`. Every push to the default branch then redeploys.
 
 ---
 
-## Repository Architecture
+## Structure
 
 ```text
 frontend-system-design/
-├── docs/                # Study roadmap, tech stack, architecture guidelines, interview strategy
-├── problems/            # 20 self-contained problem modules + problems/index.ts metadata
+├── docs/                # Roadmap, stack, architecture guidelines, interview strategy
+├── problems/            # 20 self-contained problems + problems/index.ts metadata
 │   └── 01-notification-system/
-│       ├── README.md          # Problem details and requirements
-│       ├── diagrams/
-│       │   ├── architecture.mmd   # Mermaid architecture diagram
-│       │   └── data-flow.mmd      # Mermaid data-flow diagram
-│       └── src/
-│           ├── App.tsx            # Problem page in the explorer
-│           └── App.stories.tsx    # Storybook story
-├── shared/              # Reusable UI primitives (Button, ProblemOverview), hooks, utilities, types
-├── src/                 # App shell with search, difficulty filter, and lazy-loaded problem routing
-└── .storybook/          # Storybook 11 configuration (Vitest, a11y, docs)
+│       ├── README.md        # Full problem brief & requirements
+│       ├── diagrams/        # architecture.mmd, data-flow.mmd
+│       └── src/             # App.tsx (split view) + App.stories.tsx
+├── shared/              # Button, Navbar, Footer, ProblemOverview, hooks, utilities, types
+├── src/                 # App shell (search, filters, clean-URL lazy routing)
+└── .storybook/          # Storybook 11 + Vitest + a11y config
 ```
 
-Path aliases are configured in `tsconfig.app.json` and `vite.config.ts`:
-- `@shared/*` → `shared/*`
-- `@problems/*` → `problems/*`
+Path aliases: `@shared/*` → `shared/*`, `@problems/*` → `problems/*`.
 
 ---
 
 ## Study Guides
 
-- [Roadmap](docs/roadmap.md) — The four interview levels, the problems in each, and per-problem milestones
-- [Technology Stack](docs/technology-stack.md) — Tools used in this repo and common interview alternatives
-- [Architecture Guidelines](docs/architecture-guidelines.md) — Layering, state modeling, performance, accessibility, and security principles
-- [Interview Strategy](docs/interview-strategy.md) — Pacing a 45–60 minute interview with the RADIO framework
+- **[Roadmap](docs/roadmap.md)** — Four-level progression and practice loop
+- **[Interview Strategy](docs/interview-strategy.md)** — Pacing a 45–60 min interview with RADIO
+- **[Architecture Guidelines](docs/architecture-guidelines.md)** — State, performance, accessibility, and security
+- **[Technology Stack](docs/technology-stack.md)** — Repo stack and common interview trade-offs
 
 ---
 
-## Contributing
+## Contributing & License
 
-Contributions, design improvements, and interactive prototypes are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
-
-## License
-
+Contributions and interactive prototypes are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).  
 Licensed under the [MIT License](LICENSE).
-# frontend-system-design

@@ -9,6 +9,8 @@
 **Core concepts:** CRDT · OT · conflict resolution · presence · real-time collaboration  
 **Tags:** `CRDT` · `Operational Transformation` · `Real-Time Sync` · `Presence` · `Offline Support` · `WebSockets`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/10-collaborative-editor)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)

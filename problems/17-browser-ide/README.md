@@ -9,6 +9,8 @@
 **Core concepts:** Web Workers · sandboxing · editor architecture · language services  
 **Tags:** `Browser IDE` · `Web Workers` · `Sandboxing` · `Virtual File System` · `In-Browser Bundling` · `Security`
 
+**▶ [Open the live problem page](https://frontend-system-design-lovat.vercel.app/17-browser-ide)** · [Storybook](https://frontend-system-design-lovat.vercel.app/storybook/)
+
 ## Contents
 
 1. [Problem Statement](#1-problem-statement)
